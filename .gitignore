@@ -1,0 +1,4 @@
+# Compiled binaries & Installers
+build/bin/
+installer/Output/
+*.exe

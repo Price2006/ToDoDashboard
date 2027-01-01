@@ -1,0 +1,19 @@
+{
+  "fixed": {
+    "file_version": "2.5.0.0",
+    "product_version": "2.5.0.0"
+  },
+  "info": {
+    "0000": {
+      "CompanyName": "Ariexis Industries",
+      "FileDescription": "To Do Dashboard - Smart Study & Task Manager",
+      "FileVersion": "2.5.0.0",
+      "InternalName": "ToDoDashboard",
+      "LegalCopyright": "Copyright (c) 2026 Ariexis Industries. All rights reserved.",
+      "OriginalFilename": "ToDoDashboard.exe",
+      "ProductName": "To Do Dashboard",
+      "ProductVersion": "2.5.0.0",
+      "Comments": "To Do Dashboard - Smart Study & Task Manager"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "ToDoDashboard",
+  "outputfilename": "ToDoDashboard",
+  "frontend:install": "",
+  "frontend:build": "",
+  "frontend:dev:watcher": "",
+  "frontend:dev:serverUrl": "",
+  "wailsjsdir": "./frontend/dist",
+  "author": {
+    "name": "Ariexis Industries"
+  },
+  "info": {
+    "companyName": "Ariexis Industries",
+    "productName": "To Do Dashboard",
+    "productVersion": "2.5.0.0",
+    "copyright": "Copyright (c) 2026 Ariexis Industries. All rights reserved.",
+    "comments": "To Do Dashboard - Smart Study & Task Manager"
+  }
+}
