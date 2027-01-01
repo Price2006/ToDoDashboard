@@ -1,5 +1,9 @@
 # To Do Dashboard v2.5 — Smart Study & Task Manager (Go + Wails v2)
 
+<img width="2986" height="1280" alt="todo" src="https://github.com/user-attachments/assets/be8fea14-ae55-477c-aec9-af625ca30c6a" />
+
+
+
 Native Windows desktop edition of **To Do Dashboard**, ported cleanly from Python (`pywebview` + `pystray` + `PIL`) to **Go 1.22 + Wails v2** (Zero-CGO) for low RAM usage and fast startup, with 100% feature parity.
 
 ## Key Highlights
