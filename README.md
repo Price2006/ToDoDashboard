@@ -17,10 +17,12 @@ Native Windows desktop edition of **To Do Dashboard**, ported cleanly from Pytho
   * Windows Startup (`HKCU\...\Run` with `--startup`), Start Minimized to Tray, and Single Instance Lock.
   * PID-verified Win32 window lookups (never interferes with File Explorer or other windows).
 
+<img width="1439" height="864" alt="Untitled 10 " src="https://github.com/user-attachments/assets/877840ac-a461-488d-a908-41ba243594b5" />
+
 ## Build Standalone EXE
 1. Ensure **Go 1.22+** and **Wails CLI v2** (`go install github.com/wailsapp/wails/v2/cmd/wails@latest`) are installed.
 2. Double-click **`build.bat`**.
-3. Output executable: **`build\bin\ToDoDashboard.exe`** (includes version metadata `2.5.0.0` and embedded multi-size app icon).
+3. Output executable: **`build\bin\ToDoDashboard.exe`** (includes version metadata `2.5.0.0`).
 
 ---
 Developed by **Ariexis** (Chandula Prasad) · © 2026 Ariexis. All rights reserved.
